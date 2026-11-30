@@ -1,6 +1,6 @@
 # SPEC 08 — Juego de muro de bloques jugable como "BLOQUE BUSTER"
 
-> **Status:** Aprobado
+> **Status:** Implementado
 > **Depends on:** SPEC 05, SPEC 06, SPEC 07
 > **Date:** 2026-11-30
 > **Objective:** Portar a TypeScript el juego de `references/started-games/04-arkanoid` como BLOQUE BUSTER jugable en `/juego/bloque-buster/jugar`, con el HUD, la pausa y el modal de la plataforma y sus puntuaciones en el Salón de la Fama.
