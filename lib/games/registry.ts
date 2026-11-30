@@ -1,4 +1,5 @@
 import { createAsteroidsGame } from "./asteroids/engine";
+import { createBloqueBusterGame } from "./bloque-buster/engine";
 import { createCaidaGame } from "./caida/engine";
 import type { PlayableGame } from "./types";
 
@@ -31,6 +32,18 @@ export const PLAYABLE_GAMES: Record<string, PlayableGame> = {
     ],
     startKey: "Space",
     ariaLabel: "CAÍDA: tablero de piezas",
+  },
+  "bloque-buster": {
+    create: createBloqueBusterGame,
+    lives: 3,
+    hasLevel: true,
+    extraStats: [],
+    controls: [
+      { keys: ["←", "→"], label: "mover" },
+      { keys: ["ESPACIO"], label: "lanzar" },
+    ],
+    startKey: "Space",
+    ariaLabel: "BLOQUE BUSTER: muro de bloques",
   },
 };
 
