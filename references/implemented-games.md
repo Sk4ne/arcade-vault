@@ -1,0 +1,8 @@
+# Juegos implementados
+
+| ID              | Título        | Categoría | Descripción breve                                | Color   |
+| --------------- | ------------- | --------- | ------------------------------------------------ | ------- |
+| `rocas`         | ROCAS         | SHOOTER   | Pulveriza asteroides en gravedad cero.           | yellow  |
+| `caida`         | CAÍDA         | PUZZLE    | Encaja las piezas antes de que el techo te aplaste. | magenta |
+| `bloque-buster` | BLOQUE BUSTER | ARCADE    | Rebota la pelota y destruye muros de neón.       | cyan    |
+| `serpentina`    | SERPENTINA    | ARCADE    | Crece sin morder tu propia cola.                 | green   |

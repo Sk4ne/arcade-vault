@@ -1,6 +1,7 @@
 import { createAsteroidsGame } from "./asteroids/engine";
 import { createBloqueBusterGame } from "./bloque-buster/engine";
 import { createCaidaGame } from "./caida/engine";
+import { createSerpentinaGame } from "./serpentina/engine";
 import type { PlayableGame } from "./types";
 
 // Juegos con motor real. Sus ids deben coincidir con los de public.games
@@ -44,6 +45,18 @@ export const PLAYABLE_GAMES: Record<string, PlayableGame> = {
     ],
     startKey: "Space",
     ariaLabel: "BLOQUE BUSTER: muro de bloques",
+  },
+  serpentina: {
+    create: createSerpentinaGame,
+    lives: null,
+    hasLevel: true,
+    extraStats: [{ key: "length", label: "Longitud", initial: 3 }],
+    controls: [
+      { keys: ["←", "↑", "↓", "→"], label: "mover" },
+      { keys: ["W", "A", "S", "D"], label: "también" },
+    ],
+    startKey: "Space",
+    ariaLabel: "SERPENTINA: tablero de la serpiente",
   },
 };
 
