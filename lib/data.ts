@@ -50,7 +50,7 @@ export const GAMES: Game[] = [
     id: "serpentina",
     title: "SERPENTINA",
     short: "Crece sin morder tu propia cola.",
-    long: "Una serpiente de luz recorre la grilla buscando núcleos magenta. Cada bocado la alarga y la hace más veloz. Un movimiento en falso y se devora a sí misma.",
+    long: "Guía una serpiente de luz por una grilla de neón y cómete las frutas: cada bocado la alarga una casilla. Cada cinco frutas sube el nivel, la serpiente acelera y aparece una estrella dorada que vale cinco veces más, pero solo durante cinco segundos. Choca con un muro o con tu propia cola y se acabó.",
     cat: "ARCADE",
     cover: "cover-snake",
     color: "green",
